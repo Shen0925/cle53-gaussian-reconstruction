@@ -1,0 +1,70 @@
+{
+  "created_at": "2026-11-26T15:09:42.374968+08:00",
+  "subject": "Mercedes-AMG CLE 53 Coupé / 哑光石墨灰",
+  "source": "懂车帝2026款AMG CLE53哑光石墨灰环视图",
+  "source_page": "https://www.dongchedi.com/auto/series/6051",
+  "source_count": 36,
+  "source_unchanged": true,
+  "crop": [
+    72,
+    429,
+    1986,
+    1066
+  ],
+  "training_image_size": [
+    1914,
+    637
+  ],
+  "camera_pipeline": "ALIKED-n16 + LightGlue + pycolmap 4.2.1 incremental SfM; circular 5-neighbor matching",
+  "registered_cameras": 36,
+  "sfm_points_before_filter": 11123,
+  "initialization_points": 7635,
+  "mean_reprojection_error_px": 1.111917616279954,
+  "gaussian_training": "Brush v0.3.0, Vulkan, SH degree 3, alpha masks; first stage 8000 steps / 180000 splats; all-36 refinement 8000 additional steps / 200000 splats. Gaussian parameters initialized from checkpoint, optimizer state restarted.",
+  "total_steps": 16000,
+  "gaussians": 200000,
+  "ply_sha256": "006a5b1fdf80cea2d43d1f250fe6cb8f2774f21589e442e9997b1f66080d7c8f",
+  "appearance_validation": {
+    "metrics": [
+      {
+        "name": "001.png",
+        "psnr": 25.846078004438308,
+        "ssim": 0.9147455096244812
+      },
+      {
+        "name": "010.png",
+        "psnr": 24.75962896759367,
+        "ssim": 0.9163987636566162
+      },
+      {
+        "name": "019.png",
+        "psnr": 25.904203774503873,
+        "ssim": 0.9253910183906555
+      },
+      {
+        "name": "028.png",
+        "psnr": 25.11235292142768,
+        "ssim": 0.9277224540710449
+      }
+    ],
+    "mean_psnr": 25.40556591699088,
+    "mean_ssim": 0.9210644364356995,
+    "geometry_uses_all_36": true,
+    "appearance_train_images": 32,
+    "appearance_eval_images": 4,
+    "steps": 8000,
+    "note": "仅留出高斯外观拟合；相机/几何使用全部36图。未对评估图像做对齐、调色或曝光修正；同一GT alpha>0.95区域向内腐蚀3像素。"
+  },
+  "final_render_checks": {
+    "fitted_views": 36,
+    "novel_horizontal": 8,
+    "novel_vertical": 4,
+    "method": "48 renders from final checkpoint with all optimizer rates <= 1e-12, no densification or mean noise. These are QA renders, not heldout metrics. Delivered model is unchanged export_16000.ply."
+  },
+  "limits": [
+    "Single mostly horizontal orbit; no complete interior or underside coverage.",
+    "Glass, reflections, thin spokes and occluded boundaries can ghost.",
+    "No metric scale calibration. Gaussian PLY is not a CAD surface mesh."
+  ],
+  "viewer": "Self-contained HTML, Three.js + Spark; source photos are displayed only in the explicitly labeled comparison dialog."
+}

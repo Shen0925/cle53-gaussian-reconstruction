@@ -1,0 +1,15 @@
+{
+  "browser": "User's installed Microsoft Edge",
+  "transport": "file://, self-contained HTML, no local HTTP server",
+  "observed": {
+    "model_loaded": true,
+    "ready_message": "模型已就绪 · 200,000 高斯点",
+    "live_gaussian_render_visible": true,
+    "automatic_orbit": "Verified camera changed from 0 to approximately 65 degrees with continuous model rendering",
+    "manual_orbit": "Verified mouse drag changed the camera orientation and rendered a different view",
+    "static_comparison_dialog": "Verified side-by-side original and final model render for selected camera 07; labels visible",
+    "reset": "Verified reset restored camera 01"
+  },
+  "method": "Native Windows Computer Use UI observations; screenshots inspected directly",
+  "not_claimed": ["No claim that every browser or mobile device was tested", "No exact frame-rate benchmark"]
+}

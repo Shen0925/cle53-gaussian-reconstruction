@@ -1,0 +1,7 @@
+numpy
+Pillow
+scipy
+opencv-python
+pycolmap==4.2.1
+# Install PyTorch 2.7.1 / CUDA 12.8 and official LightGlue separately.
+# Brush v0.3.0 is a separate application, not a Python dependency.

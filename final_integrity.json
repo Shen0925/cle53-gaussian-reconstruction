@@ -1,0 +1,12 @@
+{
+  "gaussians": 200000,
+  "properties": 59,
+  "finite_parameters": true,
+  "file_bytes": 47201551,
+  "sha256": "006a5b1fdf80cea2d43d1f250fe6cb8f2774f21589e442e9997b1f66080d7c8f",
+  "source_hashes_unchanged": true,
+  "final_fitted_views": 36,
+  "novel_yaw_renders": 8,
+  "novel_height_renders": 4,
+  "render_check": "48 renders from final checkpoint with all optimizer rates <= 1e-12, no densification or mean noise. These are QA renders, not heldout metrics. Delivered model is unchanged export_16000.ply."
+}
